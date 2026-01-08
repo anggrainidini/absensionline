@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ADMIN: TAMBAH GURU"
+        android:textColor="#FF69B4"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp" />
+
+    <EditText
+        android:id="@+id/etUsernameGuru"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Masukkan Nama/Username Guru"
+        android:textColorHint="#808080"
+        android:textColor="#FFC0CB"
+        android:backgroundTint="#FF69B4"
+        android:paddingLeft="10dp"
+        android:inputType="textPersonName" />
+
+    <Button
+        android:id="@+id/btnGeneratePass"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BUAT PASSWORD ACAK"
+        android:backgroundTint="#FF69B4"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp" />
+
+    <TextView
+        android:id="@+id/tvPasswordBaru"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Password akan muncul di sini"
+        android:textAlignment="center"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFC0CB"
+        android:layout_margin="30dp" />
+
+    <Button
+        android:id="@+id/btnSimpanGuru"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="SIMPAN DATA GURU"
+        android:backgroundTint="#FF1493"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+</LinearLayout>

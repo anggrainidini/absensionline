@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FORM ABSENSI SISWA"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/deep_purple"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama Siswa:"
+        android:textColor="@color/deep_purple"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etNamaSiswa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan nama lengkap"
+        android:background="@drawable/edit_text_rounded"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilih Status Absensi:"
+        android:textColor="@color/deep_purple"
+        android:textStyle="bold"/>
+
+    <RadioGroup
+        android:id="@+id/rgStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_horizontal">
+
+        <RadioButton
+            android:id="@+id/rbHadir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hadir"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/rbAlpa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alpa"/>
+
+        <RadioButton
+            android:id="@+id/rbSakit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sakit"/>
+
+        <RadioButton
+            android:id="@+id/rbIzin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Izin"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSimpanAbsen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIMPAN ABSENSI"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/soft_purple"
+        android:layout_marginTop="30dp"
+        android:textStyle="bold"/>
+
+</LinearLayout>

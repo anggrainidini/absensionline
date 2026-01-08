@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457178717442",
+    "project_id": "project-absensi-73ab6",
+    "storage_bucket": "project-absensi-73ab6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457178717442:android:8136482c2accb9d39b361b",
+        "android_client_info": {
+          "package_name": "com.absen.sederhana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi3NJZ6oWdBlpCVOoAE48C5IBdcJJglmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

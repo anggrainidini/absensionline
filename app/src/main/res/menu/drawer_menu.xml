@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tambah_guru"
+        android:title="Tambah Guru Baru" />
+    <item
+        android:id="@+id/nav_lihat_guru"
+        android:title="Daftar Guru Terdaftar" />
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Keluar Aplikasi" />
+</menu>
